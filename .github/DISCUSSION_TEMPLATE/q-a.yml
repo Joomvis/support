@@ -1,0 +1,48 @@
+title: ""
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for asking. This discussion is public: never post access tokens, passwords or data of your customers, and blur them in screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: joomvis
+    attributes:
+      label: JoomVIS version
+      placeholder: "2.1.35"
+    validations:
+      required: true
+  - type: input
+    id: joomla
+    attributes:
+      label: Joomla and PHP versions
+      placeholder: "Joomla 6.2, PHP 8.3"
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: AI app
+      placeholder: "Claude Desktop, Claude on the web, Codex…"
+    validations:
+      required: true
+  - type: input
+    id: shop
+    attributes:
+      label: E-shop and its version, if used
+  - type: textarea
+    id: test
+    attributes:
+      label: Result of Test the connection
+      description: Copy the result from the JoomVIS control panel in your Joomla administration.
+  - type: input
+    id: code
+    attributes:
+      label: Reference code of the error
+      description: Only if the assistant gave you one.
