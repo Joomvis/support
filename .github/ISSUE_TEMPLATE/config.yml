@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or help
+    url: https://github.com/Joomvis/support/discussions/categories/q-a
+    about: Ask here if you are not sure that it is a bug.
+  - name: Idea
+    url: https://github.com/Joomvis/support/discussions/categories/ideas
+    about: Suggest a tool or an improvement.
+  - name: Security problem
+    url: https://github.com/Joomvis/support/security
+    about: Report vulnerabilities privately, never in public.
